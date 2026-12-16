@@ -1,0 +1,6 @@
+interface:
+  display_name: "ArtifactQualityLoop"
+  short_description: "Подготовить карточки, слайды, документы и ничего не упустить"
+  default_prompt: "Используй $artifact-quality-loop: помоги понять задачу, выбрать способ, проверить пример и довести работу до завершения."
+policy:
+  allow_implicit_invocation: true
