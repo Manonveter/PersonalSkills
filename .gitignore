@@ -6,3 +6,8 @@ HANDOFF.md
 LocalBackups/
 Dist/
 Reviews/
+/Install.py
+/Tests/
+/ForColleagues.md
+/Compatibility.md
+/PackageManifest.json

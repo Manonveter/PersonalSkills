@@ -4,17 +4,17 @@
 
 ## Codex
 
-Установи комплект по [README](README.md). Флаг `--enable-automatic-use` добавляет общее правило о самостоятельном применении; в `agents/openai.yaml` уже разрешён автоматический выбор. Для определённого запроса можно явно написать `$artifact-quality-loop`. Автовыбор зависит от клиента, модели и контекста и не гарантирует одинаковое срабатывание.
+Установи комплект по [главной странице](../README.md). На главной странице есть готовый запрос: Codex сам подключит навык и добавит правило самостоятельного применения с сохранением остальных правил. Для определённого запроса можно явно написать `$artifact-quality-loop`. Автовыбор зависит от клиента, модели и контекста и не гарантирует одинаковое срабатывание.
 
 Источник: [официальное руководство Codex](https://learn.chatgpt.com/docs/build-skills).
 
-Переносимый файл: [artifact-quality-loop-portable.zip](Downloads/artifact-quality-loop-portable.zip).
+Переносимый файл: [artifact-quality-loop-portable.zip](../Downloads/artifact-quality-loop-portable.zip).
 
 ## Claude Code
 
 Содержимое навыка использует обычный `SKILL.md` с `name` и `description`, без обязательных команд Codex. Возьми папку из отдельного переносимого ZIP и помести её в `~/.claude/skills/artifact-quality-loop`. Путь до инструкции получится `~/.claude/skills/artifact-quality-loop/SKILL.md`.
 
-Claude Code может выбирать такие навыки самостоятельно; явный вызов — `/artifact-quality-loop`. Наш `Install.py` и Codex-файл `agents/openai.yaml` здесь не нужны. Локальная папка не означает установку в Cowork или облачную сессию.
+Claude Code может выбирать такие навыки самостоятельно; явный вызов — `/artifact-quality-loop`. Настройки интерфейса Codex здесь не требуются. Локальная папка не означает установку в Cowork или облачную сессию.
 
 Источник: [навыки Claude Code](https://code.claude.com/docs/en/skills).
 
